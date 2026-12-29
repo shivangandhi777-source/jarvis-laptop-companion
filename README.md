@@ -27,7 +27,8 @@ yes, nothing happens. That is the safety design, unchanged.
    tick **Add Python to PATH**. This is the only thing that has to be installed.
 2. Put this folder in `Documents\JARVIS`.
 3. Double-click `start.bat`. A box appears with a six-digit code.
-4. In the JARVIS app, open **Laptop** and type that code. The laptop is paired.
+4. Open the pairing page and type that code: https://jarvis-proxy-nine.vercel.app/api/laptop
+   (The JARVIS app gets a Laptop panel that does the same thing; the page works today.)
 5. Leave it running. It sits in the background and costs nothing.
 
 ## Everyday
